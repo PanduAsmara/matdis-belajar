@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matdis Studio — Rangkuman & Kuis Interaktif UAS Matematika Diskrit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Decorative floating pastel blobs -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <button class="brand-btn" data-nav="home" type="button">
+        <div class="brand-mascot" id="header-mascot"></div>
+        <div class="brand-text">
+          <span class="brand-title">Matdis Studio</span>
+          <span class="brand-sub">Teman Belajar & Persiapan UAS</span>
+        </div>
+      </button>
+
+      <div class="header-stats">
+        <div class="stat-pill xp-pill" title="XP belajar & kuis yang kamu kumpulkan">
+          <span class="stat-icon">⭐</span>
+          <span><strong id="hud-xp">0</strong> XP</span>
+        </div>
+        <div class="stat-pill streak-pill" title="Jawaban benar beruntun saat kuis">
+          <span class="stat-icon">🔥</span>
+          <span>Streak <strong id="hud-streak">0</strong></span>
+        </div>
+        <div class="stat-pill mastery-pill" title="Materi yang sudah ditandai paham">
+          <span class="stat-icon">📘</span>
+          <span><strong id="hud-progress">0</strong>/4 Modul</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigasi Materi">
+      <div class="nav-scroll">
+        <button class="nav-tab active" data-tab="home" type="button">
+          <span class="tab-emoji">🏠</span>
+          <span>Beranda & Kisi-Kisi</span>
+        </button>
+        <button class="nav-tab" data-tab="boolean" type="button">
+          <span class="tab-emoji">🤖</span>
+          <span>Aljabar Boolean</span>
+        </button>
+        <button class="nav-tab" data-tab="kmap" type="button">
+          <span class="tab-emoji">🦊</span>
+          <span>K-Map & Rangkaian</span>
+        </button>
+        <button class="nav-tab" data-tab="graf" type="button">
+          <span class="tab-emoji">🐙</span>
+          <span>Teori Graf</span>
+        </button>
+        <button class="nav-tab" data-tab="numtree" type="button">
+          <span class="tab-emoji">🐱</span>
+          <span>Konversi & Tree</span>
+        </button>
+        <button class="nav-tab nav-quiz-btn" data-tab="quiz" type="button">
+          <span class="tab-emoji">🎯</span>
+          <span>Quiz Interaktif</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <!-- ==================== TAB 1: HOME & KISI-KISI ==================== -->
+    <section id="tab-home" class="tab-panel active">
+      <div class="hero-card">
+        <div class="hero-content">
+          <div class="hero-badge">✨ Berdasarkan Materi Kuliah Bu Estu Sinduningrum + Kisi-Kisi UAS</div>
+          <h1>Taklukkan <span class="highlight-text">UAS Matdis</span> Tanpa Panik!</h1>
+          <p class="hero-desc">
+            Semua rangkuman PDF sudah diringkas rapi langkah demi langkah, lengkap dengan pembuktian soal, laboratorium <strong>K-Map & Gambar Rangkaian Otomatis</strong>, kalkulator <strong>Konversi Bilangan Tanpa Kalkulator</strong>, dan <strong>Quiz Interaktif</strong> ditemani 4 maskot lucu!
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" data-goto-quiz="uas" type="button">
+              🚀 Mulai Simulasi 4 Soal UAS
+            </button>
+            <button class="btn btn-secondary btn-lg" data-nav="kmap" type="button">
+              🦊 Buka Lab K-Map & Rangkaian
+            </button>
+          </div>
+        </div>
+        <div class="hero-squad" id="hero-squad">
+          <!-- Populated by mascots.js -->
+        </div>
+      </div>
+
+      <!-- Kisi-Kisi UAS Breakdown -->
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Peta Harta Karun UAS</span>
+          <h2>Kisi-Kisi Resmi UAS Matematika Diskrit (4 Soal)</h2>
+        </div>
+        <p class="section-note">Klik kartu mana saja untuk langsung belajar materinya!</p>
+      </div>
+
+      <div class="kisi-grid">
+        <article class="kisi-card card-purple" data-nav="graf">
+          <div class="kisi-num">Soal 1 (Quiz)</div>
+          <div class="kisi-header">
+            <h3>Teori Graf</h3>
+            <div class="mini-mascot" data-mascot="grafi"></div>
+          </div>
+          <p>Jenis graf, Derajat &amp; Lemma Jabat Tangan (<span class="mono">&Sigma;d(v) = 2|E|</span>), Sirkuit/Lintasan Euler, Matriks Ketetanggaan &amp; Bersisian, Cut-Set, Bipartit, Isomorfik, Graf Planar &amp; Kuratowski.</p>
+          <div class="kisi-meta">
+            <span class="badge badge-purple">PDF Graf (124 slide)</span>
+            <span class="link-arrow">Buka Materi →</span>
+          </div>
+        </article>
+
+        <article class="kisi-card card-mint" data-nav="numtree" data-subscroll="tree-section">
+          <div class="kisi-num">Soal 2 (Quiz)</div>
+          <div class="kisi-header">
+            <h3>Tree (Pohon)</h3>
+            <div class="mini-mascot" data-mascot="bini"></div>
+          </div>
+          <p>Pohon sebagai graf terhubung tanpa sirkuit (<span class="mono">m = n &minus; 1</span>), Pohon Merentang (Spanning Tree &amp; MST), Pohon Berakar (root, leaf, level, height), &amp; Traversal Biner (Pre/In/Post-order).</p>
+          <div class="kisi-meta">
+            <span class="badge badge-amber">Bonus Kisi-Kisi (PDF belum dikirim)</span>
+            <span class="link-arrow">Buka Ringkasan →</span>
+          </div>
+        </article>
+
+        <article class="kisi-card card-emerald" data-nav="numtree" data-subscroll="conv-section">
+          <div class="kisi-num">Soal 3 (Kisi-Kisi #1)</div>
+          <div class="kisi-header">
+            <h3>Konversi Bilangan</h3>
+            <div class="mini-mascot" data-mascot="bini"></div>
+          </div>
+          <p>Konversi <strong>Desimal &harr; Biner &harr; Oktal &harr; Heksadesimal</strong> dan sebaliknya <strong>secara manual (NO KALKULATOR!)</strong> dengan trik bagi berulang, bobot pangkat 2, dan grouping 3-bit / 4-bit.</p>
+          <div class="kisi-meta">
+            <span class="badge badge-mint">Simulator Manual + Latihan</span>
+            <span class="link-arrow">Latihan Manual →</span>
+          </div>
+        </article>
+
+        <article class="kisi-card card-orange" data-nav="kmap">
+          <div class="kisi-num">Soal 4 (Kisi-Kisi #2)</div>
+          <div class="kisi-header">
+            <h3>Minterms, Aljabar Boolean, K-Map &amp; Rangkaian</h3>
+            <div class="mini-mascot" data-mascot="karna"></div>
+          </div>
+          <p>Menyederhanakan bentuk minterms (<span class="mono">&Sigma;m(...)</span>) memakai <strong>Hukum Aljabar Boolean</strong> &amp; <strong>Peta Karnaugh</strong>, lalu menggambar <strong>rangkaian gerbang logika setelah disederhanakan</strong>.</p>
+          <div class="kisi-meta">
+            <span class="badge badge-orange">PDF Aljabar Boolean + K-Map + Soal</span>
+            <span class="link-arrow">Buka Lab →</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Persiapan UAS Checklist & Module Completion -->
+      <div class="two-col-home">
+        <div class="panel-card checklist-card">
+          <div class="panel-head">
+            <div>
+              <span class="section-tag tag-coral">Wajib Cek Sebelum Berangkat!</span>
+              <h3>Checklist Persiapan UAS Matdis</h3>
+            </div>
+            <div class="mini-mascot-sm" data-mascot="bini" data-mood="cheer"></div>
+          </div>
+          <div class="mascot-bubble">
+            <strong>Bini berpesan:</strong> "Pastikan bawa penggaris asli ya! <em>Jangan pakai Kartu Pelajar</em> buat garis K-Map &amp; rangkaian logika, dan ingat <strong>NO KALKULATOR</strong>!" ✏️📏
+          </div>
+          <ul class="uas-checklist" id="uas-checklist">
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="pensil2b" />
+                <span class="checkmark"></span>
+                <span class="check-text"><strong>Pensil 2B</strong> <small>(Diperbolehkan asalkan 2B — siap untuk coret-coret K-Map &amp; graf!)</small></span>
+              </label>
+            </li>
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="bolpein" />
+                <span class="checkmark"></span>
+                <span class="check-text"><strong>Bolpein</strong> <small>(Tinta hitam/biru jelas untuk jawaban akhir)</small></span>
+              </label>
+            </li>
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="tipex" />
+                <span class="checkmark"></span>
+                <span class="check-text"><strong>Tip-Ex / Penghapus</strong> <small>(Penghapus bersih untuk pensil 2B &amp; Tip-Ex untuk bolpein)</small></span>
+              </label>
+            </li>
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="penggaris" />
+                <span class="checkmark"></span>
+                <span class="check-text"><strong>Penggaris Asli</strong> <small class="warn-text">⚠️ Jangan pakai Kartu Pelajar!! Biar tabel kebenaran, K-Map &amp; gerbang logika rapi</small></span>
+              </label>
+            </li>
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="nokalkulator" />
+                <span class="checkmark"></span>
+                <span class="check-text"><strong>NO KALKULATOR!</strong> <small>Sudah lancar hitung manual bagi 2 / 8 / 16 &amp; grouping bit di kepala</small></span>
+              </label>
+            </li>
+          </ul>
+          <div class="checklist-status" id="checklist-status">0 / 5 perlengkapan siap</div>
+        </div>
+
+        <div class="panel-card roadmap-card">
+          <div class="panel-head">
+            <div>
+              <span class="section-tag tag-sky">Progres Rangkuman PDF</span>
+              <h3>4 Jalur Materi Belajar</h3>
+            </div>
+            <div class="mini-mascot-sm" data-mascot="boolie" data-mood="happy"></div>
+          </div>
+          <p class="muted-text">Tandai modul yang sudah kamu pelajari agar progres belajar terekam otomatis di browser.</p>
+          <div class="roadmap-list" id="roadmap-list">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: ALJABAR BOOLEAN ==================== -->
+    <section id="tab-boolean" class="tab-panel">
+      <div class="module-banner banner-cyan">
+        <div class="banner-text">
+          <span class="banner-pill">PDF 1 • 61 Slide (Bu Estu Sinduningrum)</span>
+          <h2>Aljabar Boolean &amp; Gerbang Logika</h2>
+          <p>Pelajari dari dasar pakai analogi saklar lampu, struktur aljabar biner (0 &amp; 1), 11 hukum penyederhanaan (termasuk jurus sakti 11a &amp; 11b), bentuk kanonik SOP/POS, &amp; cara menggambar rangkaian logika.</p>
+          <div style="margin-top:12px;">
+            <button class="btn btn-sm btn-primary" data-open-yt="boolean" data-yt-idx="0" type="button">🎬 Tonton Video Materi (Popup)</button>
+          </div>
+        </div>
+        <div class="banner-mascot" id="banner-boolie"></div>
+      </div>
+
+      <div id="video-strip-boolean"></div>
+
+      <div class="module-controls">
+        <div class="subnav-pills" id="boolean-subnav">
+          <button class="subpill active" data-target="bool-dasar" type="button">1. Konsep, Analogi &amp; Aksioma</button>
+          <button class="subpill" data-target="bool-hukum" type="button">2. 11 Hukum &amp; Resep Sederhana</button>
+          <button class="subpill" data-target="bool-kanonik" type="button">3. Kanonik (SOP &amp; POS)</button>
+          <button class="subpill" data-target="bool-gerbang" type="button">4. 7 Gerbang Logika (Simulasi)</button>
+          <button class="subpill" data-target="bool-latihan" type="button">5. Pembahasan Soal Lengkap PDF</button>
+        </div>
+        <button class="btn-done-toggle" data-module-toggle="boolean" type="button">✓ Tandai Paham</button>
+      </div>
+
+      <div id="boolean-content" class="module-body">
+        <!-- Rendered cleanly by boolean-data.js / app.js -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: PETA KARNAUGH & RANGKAIAN ==================== -->
+    <section id="tab-kmap" class="tab-panel">
+      <div class="module-banner banner-amber">
+        <div class="banner-text">
+          <span class="banner-pill">PDF 2 &amp; 3 + Kisi-Kisi UAS #2</span>
+          <h2>Peta Karnaugh (K-Map) &amp; Rangkaian Logika</h2>
+          <p>Cara visual super cepat menyederhanakan minterms (<span class="mono">&Sigma;m</span>), panduan pemula membaca kotak K-Map &amp; membuat gambar rangkaian, aturan Pair/Quad/Octet/Rolling/Overlap, plus <strong>Lab K-Map &amp; Kunci Jawaban Soal 1–5 + Ekstra 4 Variabel</strong>!</p>
+          <div style="margin-top:12px;">
+            <button class="btn btn-sm btn-primary" data-open-yt="kmap" data-yt-idx="0" type="button">🎬 Tonton Video K-Map (Popup)</button>
+          </div>
+        </div>
+        <div class="banner-mascot" id="banner-karna"></div>
+      </div>
+
+      <div id="video-strip-kmap"></div>
+
+      <div class="module-controls">
+        <div class="subnav-pills" id="kmap-subnav">
+          <button class="subpill active" data-target="kmap-lab" type="button">🧪 Lab Interaktif K-Map + Rangkaian</button>
+          <button class="subpill" data-target="kmap-teori" type="button">📖 Panduan Pemula &amp; Aturan K-Map</button>
+          <button class="subpill" data-target="kmap-soal" type="button">📝 Kunci Jawaban Soal 1–5 + Ekstra UAS</button>
+        </div>
+        <button class="btn-done-toggle" data-module-toggle="kmap" type="button">✓ Tandai Paham</button>
+      </div>
+
+      <div id="kmap-content" class="module-body">
+        <!-- Populated by kmap-engine.js -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: TEORI GRAF ==================== -->
+    <section id="tab-graf" class="tab-panel">
+      <div class="module-banner banner-purple">
+        <div class="banner-text">
+          <span class="banner-pill">PDF 4 • 124 Slide + Kisi-Kisi UAS Soal 1</span>
+          <h2>Teori Graf Lengkap &amp; Simulator</h2>
+          <p>Dari Jembatan Königsberg hingga Teorema Kuratowski! Lengkap dengan diagram Control Flow &amp; Vending Machine, pengecek Lemma Jabat Tangan otomatis, Matrix &amp; Adjacency List Explorer, Cut-Set, Bipartit, dan Isomorfisme.</p>
+          <div style="margin-top:12px;">
+            <button class="btn btn-sm btn-primary" data-open-yt="graf" data-yt-idx="0" type="button">🎬 Tonton Video Teori Graf (Popup)</button>
+          </div>
+        </div>
+        <div class="banner-mascot" id="banner-grafi"></div>
+      </div>
+
+      <div id="video-strip-graf"></div>
+
+      <div class="module-controls">
+        <div class="subnav-pills" id="graf-subnav">
+          <button class="subpill active" data-target="graf-dasar" type="button">1. Sejarah, Jenis &amp; 8 Aplikasi</button>
+          <button class="subpill" data-target="graf-derajat" type="button">2. Derajat &amp; Lemma Jabat Tangan</button>
+          <button class="subpill" data-target="graf-khusus" type="button">3. Lintasan, Cut-Set &amp; Graf Khusus</button>
+          <button class="subpill" data-target="graf-matriks" type="button">4. Representasi Matriks (Explorer)</button>
+          <button class="subpill" data-target="graf-isomorfik" type="button">5. Isomorfik, Planar &amp; Kuratowski</button>
+        </div>
+        <button class="btn-done-toggle" data-module-toggle="graf" type="button">✓ Tandai Paham</button>
+      </div>
+
+      <div id="graf-content" class="module-body">
+        <!-- Populated by graf-engine.js -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: KONVERSI BILANGAN & TREE ==================== -->
+    <section id="tab-numtree" class="tab-panel">
+      <div class="module-banner banner-emerald">
+        <div class="banner-text">
+          <span class="banner-pill">Kisi-Kisi UAS #1 (Konversi) &amp; Quiz 2 (Tree)</span>
+          <h2>Konversi Bilangan (No Kalkulator!) &amp; Tree</h2>
+          <p>Latih konversi Desimal, Biner, Oktal, dan Heksadesimal dengan langkah coretan tangan &amp; trik cepat pangkat 2 — plus materi lengkap <strong>Tree (Pohon), MST Prim &amp; Kruskal, Pohon Ekspresi, &amp; Traversal</strong>!</p>
+          <div style="margin-top:12px;">
+            <button class="btn btn-sm btn-primary" data-open-yt="numtree" data-yt-idx="0" type="button">🎬 Tonton Video Konversi &amp; Tree (Popup)</button>
+          </div>
+        </div>
+        <div class="banner-mascot" id="banner-bini"></div>
+      </div>
+
+      <div id="video-strip-numtree"></div>
+
+      <div class="module-controls">
+        <div class="subnav-pills" id="numtree-subnav">
+          <button class="subpill active" data-target="nt-konversi" type="button">🔢 Konversi Manual &amp; Trik Cepat</button>
+          <button class="subpill" data-target="nt-drill" type="button">⚡ Latihan Cepat Konversi</button>
+          <button class="subpill" data-target="nt-tree" type="button">🌳 Tree, MST &amp; Traversal Lengkap</button>
+        </div>
+        <button class="btn-done-toggle" data-module-toggle="numtree" type="button">✓ Tandai Paham</button>
+      </div>
+
+      <div id="numtree-content" class="module-body">
+        <!-- Populated by number-tree.js -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6: ARENA QUIZ INTERAKTIF ==================== -->
+    <section id="tab-quiz" class="tab-panel">
+      <div class="module-banner banner-coral">
+        <div class="banner-text">
+          <span class="banner-pill">Pilihan Ganda • Essai UAS • Rangkai Sirkuit / Graf / Tree</span>
+          <h2>Arena Quiz &amp; Tantangan Praktik Interaktif</h2>
+          <p>Pilih <strong>Pilihan Ganda</strong> (40+ soal &amp; simulasi kisi-kisi UAS), <strong>Soal Essai Tulis UAS</strong> dengan koreksi otomatis, atau <strong>Tantangan Praktik Langsung</strong> merangkai gerbang logika, menggambar graf, dan membangun Tree/MST!</p>
+        </div>
+        <div class="banner-mascot" id="banner-quiz"></div>
+      </div>
+
+      <div id="quiz-root">
+        <!-- Populated by app.js + quiz-data.js + builders.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- YouTube Video Modal Popup -->
+  <div class="yt-modal-backdrop" id="yt-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="yt-modal-title">
+    <div class="yt-modal-dialog">
+      <div class="yt-modal-head">
+        <h3 id="yt-modal-title">🎬 Video Materi</h3>
+        <button class="yt-close-btn" id="yt-modal-close" type="button" aria-label="Tutup Video">✕</button>
+      </div>
+      <div class="yt-modal-tabs" id="yt-modal-tabs"></div>
+      <div id="yt-player-wrap"></div>
+      <div class="yt-modal-info" id="yt-modal-info"></div>
+    </div>
+  </div>
+
+  <!-- Floating Cute Study Buddy Toast -->
+  <div class="buddy-toast" id="buddy-toast" aria-live="polite">
+    <div class="buddy-toast-avatar" id="buddy-toast-avatar"></div>
+    <div class="buddy-toast-msg" id="buddy-toast-msg"></div>
+  </div>
+
+  <footer class="site-footer">
+    <p>
+      <strong>Matdis Studio</strong> — Dirangkum dari slide Matematika Diskrit (<em>Aljabar Boolean</em>, <em>Peta Karnaugh</em>, <em>Soal K-Map</em>, <em>Graf</em>) oleh Estu Sinduningrum, ST, MT + Bonus Persiapan Kisi-Kisi UAS (<em>Konversi Bilangan &amp; Tree</em>). Semangat UAS, jangan lupa pensil 2B &amp; penggaris asli! ✏️📐
+    </p>
+  </footer>
+
+  <!-- Scripts loaded cleanly in dependency order (works both on file:// and http://) -->
+  <script src="js/mascots.js"></script>
+  <script src="js/video-modal.js"></script>
+  <script src="js/boolean-data.js"></script>
+  <script src="js/kmap-engine.js"></script>
+  <script src="js/graf-engine.js"></script>
+  <script src="js/number-tree.js"></script>
+  <script src="js/builders.js"></script>
+  <script src="js/quiz-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
